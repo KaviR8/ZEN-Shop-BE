@@ -8,7 +8,7 @@ const {
     login,
     getAllUsers
 } = require('../Controller/UserController');
-const verifyToken = require('../Middleware/verifyTOken');
+const verifyToken = require('../Middleware/verifyToken');
 const verifyAdmin = require('../Middleware/verifyAdmin');
 
 router.post('/signup', signup);
